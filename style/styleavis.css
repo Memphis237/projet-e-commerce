@@ -1,0 +1,104 @@
+/* ================================================
+   STYLES SPÉCIFIQUES AU FORMULAIRE D’AVIS (#avis-section)
+   ================================================ */
+
+#avis-section {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 40px;
+    margin: 40px auto;
+}
+
+#avis-section .avis-titre {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Conteneur du formulaire */
+#avis-section .avis-form {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Libellés */
+#avis-section .avis-label {
+    font-weight: bold;
+}
+
+/* Champs de saisie */
+#avis-section .avis-input,
+#avis-section .avis-textarea,
+#avis-section .avis-select {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Zone de texte */
+#avis-section .avis-textarea {
+    resize: vertical;
+}
+
+/* Bouton d’envoi */
+#avis-section .avis-bouton {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    display: block;
+    margin: 10px auto 0;
+    transition: background 0.3s ease;
+}
+
+#avis-section .avis-bouton:hover {
+    background: #218838;
+}
+
+/* Sélecteur de note */
+#avis-section .avis-select option {
+    color: #333;
+}
+
+/* ============================
+   SECTION DES AVIS (SI UTILISÉE)
+   ============================ */
+
+#avis-section .avis {
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+#avis-section .avis-item {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+#avis-section .avis-item strong {
+    color: #007bff;
+}
+
+#avis-section .note {
+    color: #ff9800;
+    font-size: 18px;
+}
+
+#avis-section .date {
+    color: #888;
+    font-size: 0.9em;
+    text-align: right;
+}
