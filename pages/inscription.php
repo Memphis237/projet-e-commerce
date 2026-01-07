@@ -57,9 +57,6 @@ if($stmt -> execute()){
       <div data-mdb-input-init class="form-outline">
         <label class="form-label" for="form3Example1"style="position:relative;margin-left:25%;">Nom</label>
         <input type="text" id="form3Example1" class="form-control" style="width: 50%; position:relative;margin:auto;" placeholder="Veuillez entrer votre nom" name="nom"/>
-       /* This PHP code block is checking if the variable `` is not empty. If `` is not
-       empty, it will display a red-colored message with a font size of 22px and margin-left of
-       390px on the webpage. */
         <?php if(!empty($message)){;?>
             <span style="color: red; font-size: 22px; margin-left:390px"><?=$message;?></span>
         <?php };?>
